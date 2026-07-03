@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Now | IRON PULSE</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="join style.css">
+</head>
+<body>
+
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a class="navbar-brand" href="index.html"><span class="text-red">IRON</span>PULSE</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="nav-links" id="navLinks">
+                <a class="nav-link" href="index.html#home">Home</a>
+                <a class="nav-link" href="about.html">About</a>
+                <a class="nav-link" href="classes.html">Classes</a>
+                <a class="nav-link" href="membership.html">Membership</a>
+                <a class="nav-link" href="index.html#bmi">BMI Calculator</a>
+                <a class="nav-link" href="index.html#contact">Contact</a>
+                <button class="btn btn-red btn-nav" id="openModalBtn">Join Now</button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero join-page-hero">
+        <div class="container">
+            <div class="hero-content text-center" data-aos="fade-up" data-aos-duration="1000" style="margin: 0 auto;">
+                <h1>Start Your <span class="text-red">Evolution</span></h1>
+                <p>Fill out the application below to secure your exclusive tier membership and step into elite performance.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-black">
+        <div class="container">
+            <div class="join-form-wrapper" data-aos="zoom-in">
+                
+                <div class="custom-card join-card" id="mainJoinContainer">
+                    <h2 style="margin-bottom: 25px; text-transform: uppercase; text-align: center;">Registration Form</h2>
+                    
+                    <form id="dedicatedJoinForm" onsubmit="handleDedicatedJoin(event)">
+                        
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Full Name</label>
+                                <input type="text" class="form-control" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Email Address</label>
+                                <input type="email" class="form-control" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Phone Number</label>
+                                <input type="tel" class="form-control" placeholder="+1 234 567 890" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Select Tier Plan</label>
+                                <select class="form-control select-dropdown" style="background-color: #121212; color: #fff;" required>
+                                    <option value="" disabled selected>Choose a package...</option>
+                                    <option value="basic">Basic Tier ($29/mo)</option>
+                                    <option value="standard">Standard Tier ($49/mo)</option>
+                                    <option value="premium">Premium Tier ($79/mo)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Additional Fitness Goals / Notes</label>
+                            <textarea rows="4" class="form-control" placeholder="Tell us what you want to achieve..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-red w-100 py-3" style="font-size: 1.1rem; margin-top: 10px;">Submit Application</button>
+                    </form>
+
+                    <div id="joinSuccessState" class="d-none text-center">
+                        <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+                        <h3 class="text-red" style="margin-bottom: 10px; text-transform: uppercase;">Membership Activated!</h3>
+                        <p style="color: var(--text-muted); margin-bottom: 25px;">Thank you for registering. Your premium account configuration is complete.</p>
+                        <a href="index.html" class="btn btn-outline-white">Go Back Home</a>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 IRON PULSE Gym. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+
+    <script>
+        function handleDedicatedJoin(event) {
+            event.preventDefault();
+            
+            // 1. Alert user
+            alert('Registration Successful!');
+            
+            // 2. Hide form fields
+            document.getElementById('dedicatedJoinForm').classList.add('d-none');
+            
+            // 3. Show clean success state panel inside the card
+            document.getElementById('joinSuccessState').classList.remove('d-none');
+            
+            // 4. Hide all active Join buttons across navbar/global context
+            const allJoinBtns = document.querySelectorAll('#openModalBtn, .btn-nav');
+            allJoinBtns.forEach(btn => {
+                btn.style.display = 'none';
+            });
+        }
+    </script>
+</body>
+</html>

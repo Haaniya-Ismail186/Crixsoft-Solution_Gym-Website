@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Classes | IRON PULSE</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="classes style.css">
+</head>
+<body>
+
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a class="navbar-brand" href="index.html"><span class="text-red">IRON</span>PULSE</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="nav-links" id="navLinks">
+                 <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link" href="about.html">About</a>
+                <a class="nav-link active " href="classes.html">Classes</a>
+                <a class="nav-link" href="pricing.html">Membership</a>
+                <a class="nav-link" href="bmi.html">BMI Calculator</a>
+                <a class="nav-link" href="contact.html">Contact</a>
+                <a href="join.html" class="btn btn-red btn-nav" id="openModalBtn">Join Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero classes-hero">
+        <div class="container">
+            <div class="hero-content text-center" data-aos="fade-up" data-aos-duration="1000" style="margin: 0 auto;">
+                <h1>Our Training <span class="text-red">Programs</span></h1>
+                <p>Choose a program that fits your goals. From raw strength to extreme endurance, we have the perfect class for you.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-black">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h6 class="text-red">Explore Schedules</h6>
+                <h2>Find Your Discipline</h2>
+            </div>
+            
+            <div class="classes-page-grid">
+                
+                <div class="class-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=600" alt="Strength Training">
+                    </div>
+                    <div class="card-body">
+                        <h3>Strength Training</h3>
+                        <p>Build raw power, hypertrophy, and core stabilization using free weights and compound movements.</p>
+                        <span class="class-timing"><i class="fa-regular fa-clock text-red"></i> Mon, Wed, Fri | 07:00 AM</span>
+                    </div>
+                </div>
+
+                <div class="class-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=600" alt="Cardio">
+                    </div>
+                    <div class="card-body">
+                        <h3>High Intensity Cardio</h3>
+                        <p>Burn fat fast, boost stamina, and amplify cardiovascular health with explosive high-energy intervals.</p>
+                        <span class="class-timing"><i class="fa-regular fa-clock text-red"></i> Tue, Thu, Sat | 08:30 AM</span>
+                    </div>
+                </div>
+
+                <div class="class-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=600" alt="Yoga">
+                    </div>
+                    <div class="card-body">
+                        <h3>Yoga & Flexibility</h3>
+                        <p>Restore optimal joint mobility, find mental clarity, and ease deep muscle tension with stretching.</p>
+                        <span class="class-timing"><i class="fa-regular fa-clock text-red"></i> Daily | 06:00 AM</span>
+                    </div>
+                </div>
+
+                <div class="class-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?q=80&w=600" alt="Boxing">
+                    </div>
+                    <div class="card-body">
+                        <h3>Boxing & MMA</h3>
+                        <p>Learn combat fundamentals, improve reflexes, and shred calories with heavy bag drills and sparring.</p>
+                        <span class="class-timing"><i class="fa-regular fa-clock text-red"></i> Mon, Wed | 06:30 PM</span>
+                    </div>
+                </div>
+
+                <div class="class-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=600" alt="CrossFit">
+                    </div>
+                    <div class="card-body">
+                        <h3>CrossFit WOD</h3>
+                        <p>High-intensity functional movements designed to push human limits and forge elite fitness standards.</p>
+                        <span class="class-timing"><i class="fa-regular fa-clock text-red"></i> Tue, Fri | 05:00 PM</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 IRON PULSE Gym. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <div class="custom-modal" id="joinModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Start Your Journey</h3>
+                <button class="close-modal" id="closeModalBtn">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form onsubmit="event.preventDefault(); alert('Registration Successful!'); document.getElementById('joinModal').classList.remove('active');">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" class="form-control" placeholder="Your Name" required>
+                    </div>
+                    <button type="submit" class="btn btn-red w-100">Submit Application</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

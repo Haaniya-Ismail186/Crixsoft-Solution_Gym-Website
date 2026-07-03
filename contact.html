@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | IRON PULSE</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="contact style.css">
+</head>
+<body>
+
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a class="navbar-brand" href="index.html"><span class="text-red">IRON</span>PULSE</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="nav-links" id="navLinks">
+                <a class="nav-link" href="index.html#home">Home</a>
+                <a class="nav-link" href="about.html">About</a>
+                <a class="nav-link" href="classes.html">Classes</a>
+                <a class="nav-link" href="membership.html">Membership</a>
+                <a class="nav-link" href="bmi.html">BMI Calculator</a>
+                <a class="nav-link active" href="contact.html">Contact</a>
+                <a href="join.html" class="btn btn-red btn-nav" id="openModalBtn">Join Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero contact-hero">
+        <div class="container">
+            <div class="hero-content text-center" data-aos="fade-up" data-aos-duration="1000" style="margin: 0 auto;">
+                <h1>Get In <span class="text-red">Touch</span></h1>
+                <p>Have questions? We are here to help. Reach out today and start your journey with the ultimate fitness community.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-black">
+        <div class="container">
+            <div class="contact-wrapper">
+                
+                <div class="contact-form-side" data-aos="fade-right">
+                    <div class="custom-card">
+                        <h3 style="margin-bottom: 20px; text-transform: uppercase;">Drop A Message</h3>
+                        <form id="contactForm" onsubmit="validateForm(event)">
+                            <div class="form-group">
+                                <label>Your Name</label>
+                                <input type="text" id="name" class="form-control" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Your Email</label>
+                                <input type="email" id="email" class="form-control" placeholder="john@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Message</label>
+                                <textarea id="message" rows="5" class="form-control" placeholder="Write your query here..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-red w-100 py-3">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="contact-info-side" data-aos="fade-left">
+                    <div class="info-box">
+                        <h3 style="margin-bottom: 20px; text-transform: uppercase; color: var(--primary-red);">Headquarters</h3>
+                        <p><i class="fa-solid fa-location-dot text-red"></i> 123 Fitness Street, New York</p>
+                        <p><i class="fa-solid fa-phone text-red"></i> +1 234 567 890</p>
+                        <p><i class="fa-solid fa-envelope text-red"></i> contact@ironpulse.com</p>
+                        <p><i class="fa-solid fa-clock text-red"></i> Mon - Sat: 5:00 AM - 11:00 PM</p>
+                    </div>
+                    
+                    <div class="map-placeholder">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.4284988636453!2d-73.985428!3d40.7484405!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2s!4v1625000000000!5m2!1sen!2s" 
+                            width="100%" 
+                            height="200" 
+                            style="border:0; border-radius: 6px; filter: grayscale(1) invert(1) opacity(0.7);" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 IRON PULSE Gym. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <div class="custom-modal" id="joinModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Start Your Journey</h3>
+                <button class="close-modal" id="closeModalBtn">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form onsubmit="event.preventDefault();">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" class="form-control" placeholder="Your Name" required>
+                    </div>
+                    <button type="submit" class="btn btn-red w-100">Submit Application</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
